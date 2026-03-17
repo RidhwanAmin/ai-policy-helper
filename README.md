@@ -1,9 +1,3 @@
-# CLAUDE.md
-
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
-
----
-
 ## Goal
 
 Local-first **Policy & Product Helper** — a RAG system that ingests markdown policy docs, answers questions with grounded citations, and exposes metrics.
